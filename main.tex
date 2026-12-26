@@ -1992,9 +1992,14 @@ edges, finite differences, exponent balances and the change of variables
 in the angular advance. The general construction and the wave and
 spectral estimates are proved analytically.
 
+\paragraph{Formalization scope.}
+Under a packing hypothesis, a partial Lean~4 formalization rules out every power saving at the scale $k^{d-1}$ for the count and, given a local spectral representation, at the scale $k^{d-2}$ for the first Riesz mean.
+For fixed $\gamma\ge0$, it derives simultaneous lower bounds for both signed dyadic averages from local integrability, the unsigned estimate \eqref{eq:average} at $\lambda=q^K$ and the bound $\int_0^{k^2} E_{\gamma,r_\gamma}(X)\,dX=O(k^{d+\gamma})$.
+The geometric constructions, the derivation of these analytic inputs, the general critical-order estimate and the wave trace bounds remain outside the formalization.
+
 \section*{Author contributions and use of AI}
 \pdfbookmark[1]{Author contributions and use of AI}{disclosure}
-Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed the manuscript, and take full responsibility for its content. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript preparation and editing.
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed the manuscript, and take full responsibility for its content. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, Lean 4 formalization, and manuscript preparation and editing.
 
 \pdfbookmark[1]{References}{bibliography}
 \begin{thebibliography}{HHZ}
